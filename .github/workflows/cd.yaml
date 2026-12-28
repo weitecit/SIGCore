@@ -103,8 +103,8 @@ jobs:
           CR_TIMEOUT: "300"
           CR_INGRESS_STATUS: "internal"
           # Direct VPC egress: red y subred por entorno (la subred debe existir antes de desplegar).
-          CR_VPC_NETWORK: "sigcore-${{ vars.ENVIRONMENT }}"
-          CR_VPC_SUBNET: "subred-sigcore-${{ vars.ENVIRONMENT }}-direct"
+          CR_VPC_NETWORK: "weitec-${{ vars.ENVIRONMENT }}"
+          CR_VPC_SUBNET: "weitec-${{ vars.ENVIRONMENT }}-sigcore"
           CR_LABEL_ENV: "${{ vars.ENVIRONMENT }}"
           CR_APP_MAX_REQUEST_BYTES: "52428800"
           CR_MAX_SCALE: "1"
